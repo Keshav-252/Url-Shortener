@@ -1,0 +1,8 @@
+To implement:
+indexing
+redis
+load balancer
+
+implemented:
+global err handler
+bcrypt
